@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Vinita Greinch | Runway</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+  font-family:'Playfair Display',serif;
+  background:#070707;
+  color:#f5f5f5;
+  scroll-behavior:smooth;
+}
+
+/* HEADER */
+header{
+  position:fixed;
+  top:0;
+  width:100%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 50px;
+  background:rgba(0,0,0,0.6);
+  backdrop-filter:blur(12px);
+  z-index:100;
+}
+
+.logo{
+  width: 100px;
+}
+
+nav a{
+  margin-left:15px;
+  color:#ddd;
+  text-decoration:none;
+  cursor:pointer;
+  font-size:13px;
+}
+
+nav a:hover{color:gold;}
+
+/* HERO RUNWAY */
+.hero{
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  background:
+    radial-gradient(circle at center, rgba(255,215,0,0.12), transparent 60%),
+    url('img/for.png');
+  background-size:cover;
+  background-position:center;
+}
+
+.hero h1{
+  font-size:80px;
+  color:gold;
+  letter-spacing:10px;
+  font-family: sans-serif;
+}
+
+.hero p{
+  opacity:0.7;
+  max-width:500px;
+  margin-top:10px;
+}
+
+/* SECTIONS */
+section{
+  padding:30px;
+  text-align:center;
+}
+
+h2{
+  color:gold;
+  font-size:40px;
+  letter-spacing:4px;
+  
+}
+.about{
+    padding: 20px;
+}
+
+/* FILTER */
+.filters{
+  margin-top:20px;
+}
+
+.filters button{
+  background:none;
+  border:1px solid gold;
+  color:gold;
+  padding:8px 15px;
+  margin:5px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.filters button:hover{
+  background:gold;
+  color:black;
+}
+
+/* GRID RUNWAY */
+.grid{
+  margin-top:40px;
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+}
+
+.card{
+  background:#111;
+  border:1px solid rgba(255,215,0,0.1);
+  padding:12px;
+  cursor:pointer;
+  transition:0.4s;
+  opacity:0;
+  transform:translateY(30px);
+  animation:fadeUp 0.8s forwards;
+}
+
+.card:hover{
+  transform:translateY(-8px);
+  border-color:gold;
+}
+
+.card img{
+  width:100%;
+  height:auto;
+  object-fit:cover;
+}
+
+.price{color:gold;margin-top:8px;}
+
+/* ABOUT */
+.about{
+  max-width:800px;
+  margin:auto;
+  line-height:1.8;
+  opacity:0.8;
+}
+
+/* CART */
+.cart{
+  position:fixed;
+  right:-360px;
+  top:0;
+  width:320px;
+  height:100%;
+  background:#0c0c0c;
+  border-left:1px solid gold;
+  padding:20px;
+  transition:0.4s;
+}
+
+.cart.open{right:0;}
+
+.cart-item{
+  padding:8px;
+  border-bottom:1px solid #222;
+  font-size:13px;
+}
+
+/* MODAL */
+.modal{
+  display:none;
+  position:fixed;
+  top:0;left:0;
+  width:100%;
+  height:100%;
+  background:rgba(0,0,0,0.85);
+  justify-content:center;
+  align-items:center;
+}
+
+.box{
+  background:#111;
+  padding:25px;
+  border:1px solid gold;
+  width:320px;
+  text-align:center;
+}
+
+.btn{
+  margin-top:10px;
+  padding:10px 20px;
+  border:1px solid gold;
+  background:none;
+  color:gold;
+  cursor:pointer;
+}
+
+.btn:hover{background:gold;color:black;}
+
+/* ANIMATION */
+@keyframes fadeUp{
+  to{opacity:1;transform:translateY(0);}
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+  .grid{grid-template-columns:1fr;}
+  .hero h1{font-size:40px;}
+}
+/* CONTACT */
+
+.contact{
+  max-width:600px;
+  margin:40px auto;
+  padding:40px;
+  background:#111;
+  border:1px solid rgba(255,215,0,0.3);
+  line-height:2;
+  font-size:18px;
+}
+
+.contact p{
+  opacity:0.8;
+}
+
+.social{
+  margin-top:25px;
+}
+
+.social a{
+  color:gold;
+  text-decoration:none;
+  margin:0 15px;
+  transition:0.3s;
+}
+
+.social a:hover{
+  color:white;
+  letter-spacing:2px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo"><img src="img/vn_logo.png" alt="" class="logo"></div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#shop">Collection</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<div class="hero">
+  <h1>Vinita Greinch</h1>
+  <p>Fashion as architecture. Identity as luxury.</p>
+</div>
+
+
+<!-- ABOUT -->
+<section id="about">
+  <h2>ABOUT</h2>
+  <div class="about">
+    Vinita Greinch exists at the intersection of art, structure, and identity.  
+    Each piece is designed as a statement — not of fashion, but of presence.
+
+    We reject fast trends. We build timeless silhouettes that live beyond seasons.
+    <br>
+    Vinita Greinch is a luxury fashion house built on the dialogue between culture, symbolism, and contemporary design.
+
+Every garment is created as a wearable work of art — crafted with intention, defined by detail, and designed to transcend trends. Drawing inspiration from global heritage, sacred symbols, and architectural forms, the brand transforms stories into silhouettes.
+
+We believe true luxury is not found in excess, but in meaning. Our collections are created for those who value individuality, authenticity, and timeless elegance.
+
+Vinita Greinch does not follow fashion. It creates its own language.
+  </div>
+</section>
+
+<!-- SHOP -->
+<section id="shop">
+  <h2>COLLECTION</h2>
+  <div class="shop">
+<div class="grid">
+
+  <div class="card">
+    <img src="img/one.jpg" alt="">
+    <h2>Karas</h2>
+  </div>
+
+  <div class="card">
+    <img src="img/two.jpg" alt="">
+    <h2>Velvet Tulip</h2>
+  </div>
+
+  <div class="card">
+    <img src="img/three.jpg" alt="">
+    <h2>Midnight Tulip Kimono</h2>
+  </div>
+
+
+
+</div>
+
+  </div>
+  <section id="contact">
+  <h2>CONTACT</h2>
+
+  <div class="contact">
+    <p>Vinita Greinch Fashion House</p>
+    <p>📍 Yerevan, Armenia</p>
+    <p>📞 +374 XX XX XX XX</p>
+    <p>✉️ info@vinitagreinch.com</p>
+
+    <div class="social">
+      <a href="#">Instagram</a>
+      <a href="#">Facebook</a>
+      <a href="#">Pinterest</a>
+    </div>
+  </div>
+</section>
+</body>
+</html>
